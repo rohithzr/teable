@@ -35,5 +35,6 @@
       "pattern": "./packages/*/"
     }
   ],
-  "vitest.maximumConfigs": 10
+  "vitest.maximumConfigs": 10,
+  "postman.settings.dotenv-detection-notification-visibility": false
 }
